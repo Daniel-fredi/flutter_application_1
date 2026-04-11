@@ -9,6 +9,8 @@ import 'view/50_sabores.dart';
 import 'view/100_sabores.dart';
 import 'view/resumopedido.dart';
 import 'view/registrar.dart';
+import 'view/esqueci_senha.dart';
+import 'view/sobre.dart';
 
 void main() {
   runApp(
@@ -41,6 +43,8 @@ class MainApp extends StatelessWidget {
         '/sabores50': (context) => const Sabores50Screen(),
         '/sabores100': (context) => const Sabores100Screen(),
         '/resumo': (context) => const ResumoPedidoScreen(),
+        '/esqueci': (context) => const EsqueciSenhaScreen(),
+        '/sobre': (context) => const SobreScreen(),
       },
     );
   }

@@ -10,8 +10,22 @@ class LoginScreen extends StatelessWidget {
 
       body: Column(
         children: [
-          const SizedBox(height: 100),
+          const SizedBox(height: 50),
 
+          // ❓ BOTÃO SOBRE
+          Row(
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              IconButton(
+                onPressed: () {
+                  Navigator.pushNamed(context, '/sobre');
+                },
+                icon: const Icon(Icons.help_outline),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 20),
 
           const Text(
             'Salgadinhos Jah',
@@ -49,7 +63,7 @@ class LoginScreen extends StatelessWidget {
                 children: [
                   const SizedBox(height: 20),
 
-            
+                  // 📧 EMAIL
                   TextField(
                     decoration: InputDecoration(
                       hintText: 'Email',
@@ -64,7 +78,7 @@ class LoginScreen extends StatelessWidget {
 
                   const SizedBox(height: 16),
 
-
+                  // 🔒 SENHA
                   TextField(
                     obscureText: true,
                     decoration: InputDecoration(
@@ -78,8 +92,23 @@ class LoginScreen extends StatelessWidget {
                     ),
                   ),
 
-                  const SizedBox(height: 30),
+                  // 🔥 ESQUECI SENHA
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: TextButton(
+                      onPressed: () {
+                        Navigator.pushNamed(context, '/esqueci');
+                      },
+                      child: const Text(
+                        'Esqueci minha senha',
+                        style: TextStyle(color: Colors.black),
+                      ),
+                    ),
+                  ),
 
+                  const SizedBox(height: 10),
+
+                  // 🔥 BOTÃO ENTRAR
                   SizedBox(
                     width: double.infinity,
                     height: 55,
@@ -106,7 +135,7 @@ class LoginScreen extends StatelessWidget {
 
                   const SizedBox(height: 20),
 
-              
+                  // 📝 CRIAR CONTA
                   TextButton(
                     onPressed: () {
                       Navigator.pushNamed(context, '/registrar');
