@@ -62,7 +62,7 @@ class SobreScreen extends StatelessWidget {
                     SizedBox(height: 8),
 
                     Text(
-                      'O aplicativo tem como objetivo facilitar a realização de pedidos de salgados, permitindo que o usuário escolha sabores, quantidades e finalize o pedido de forma rápida e prática.',
+                      'O aplicativo tem como objetivo facilitar a realização de pedidos de salgados, permitindo que o usuário escolha sabores, quantidades e finalize o pedido e receba na sua casa de forma rápida e prática.',
                     ),
 
                     SizedBox(height: 20),
@@ -95,7 +95,7 @@ class SobreScreen extends StatelessWidget {
 
                     SizedBox(height: 8),
 
-                    Text('Disciplina: programação mobile'),
+                    Text('Disciplina: Programação Mobile'),
                     Text('Instituição: FATEC'),
                     Text('Professor: Rodrigo Plotze'),
 
